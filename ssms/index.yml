@@ -5,8 +5,8 @@ summary: Obtain and use SQL Server Management Studio (SSMS) to connect to and qu
 metadata:
   title: SQL Server Management Studio
   description: Learn how to use SQL Server Management Studio (SSMS) to connect to and query SQL Server, Azure SQL Database, Azure SQL Managed Instance, SQL database in Microsoft Fabric, and more.
-  author: rwestMSFT
-  ms.author: randolphwest
+  author: cwebb-msft
+  ms.author: chweb
   ms.date: 05/19/2025
   ms.service: sql-server-management-studio
   ms.topic: landing-page

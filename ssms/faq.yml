@@ -4,7 +4,7 @@ metadata:
   description: Get answers to frequently asked questions about SSMS.
   author: erinstellato-ms
   ms.author: erinstellato
-  ms.reviewer: randolphwest
+  ms.reviewer: chweb
   ms.date: 05/29/2026
   ms.service: sql-server-management-studio
   ms.topic: faq
