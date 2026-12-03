@@ -58,6 +58,7 @@ For previous versions of SSMS, see:
 | GitHub Copilot Agent Mode | Added support for opening SSMS utilities from chat, including Activity Monitor, XEvent Profiler, Schema Compare, and Generate Scripts. |
 | Migration Assistant | Improved assessment performance for SQL Server instances with many databases. |
 | Query Editor | Improved Azure SQL Database switching performance when selecting a database from the current database drop-down menu. |
+| Query Editor | Added Hot Exit (preview), which automatically saves open query editor files, including unsaved ones, and reopens them the next time you start SSMS. To turn it on, go to **Tools** > **Options** > **Projects and Solutions** > **General** and select **Reopen unsaved documents on solution load or empty environment**. See [Add ability for SSMS to automatically save (auto-save) and automatically open (re-open) editor files whether they are saved or not](https://developercommunity.visualstudio.com/t/Add-ability-for-SSMS-to-automatically-sa/10897572). |
 | Results Grid | Added support for customizing the thousands separator used to display numbers in the results grid. |
 | SQL Formatter | Added settings for `JOIN`/`APPLY` indentation and starting the `SELECT` list on a new line. |
 | Visual Studio | Updated to Visual Studio 18.12.1 [12405.243]. |
