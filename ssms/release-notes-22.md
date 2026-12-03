@@ -4,7 +4,7 @@ description: Updates, improvements, and bug fixes for the current version of SQL
 author: mbarickman
 ms.author: mbarickman
 ms.reviewer: mahyon
-ms.date: 11/17/2026
+ms.date: 12/03/2026
 ms.service: sql-server-management-studio
 ms.topic: whats-new
 ms.collection:
