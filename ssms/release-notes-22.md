@@ -4,7 +4,7 @@ description: Updates, improvements, and bug fixes for the current version of SQL
 author: mbarickman
 ms.author: mbarickman
 ms.reviewer: mahyon
-ms.date: 12/03/2026
+ms.date: 12/08/2026
 ms.service: sql-server-management-studio
 ms.topic: whats-new
 ms.collection:
@@ -29,9 +29,60 @@ For previous versions of SSMS, see:
 - [Release notes for SQL Server Management Studio (SSMS) 20](release-notes-20.md)
 - [Release notes for SQL Server Management Studio (SSMS) 19 and earlier versions](release-notes-19.md)
 
-### 22.12.1
+<a id="22.13.0"></a>
+
+### 22.13.0
 
 **[Download SQL Server Management Studio (SSMS) 22](https://aka.ms/ssms/22/release/vs_SSMS.exe)**
+
+- Release number: 22.13.0
+- Release date: December 8, 2026
+
+#### What's new in 22.13.0
+
+| Feature | Details |
+| --- | --- |
+| Data-tier application | Added support for saving and loading deployment profiles in the Apply wizard. |
+| Data-tier application | Added an **Open in Schema Compare** option when reviewing a `.dacpac` deployment in the Apply wizard. The selected `.dacpac` file is the source, and the connected database is the target. |
+| GitHub Copilot in SSMS | Added an option to export a chat thread to a Markdown file from the chat header or session history. |
+| Libraries | Updated Microsoft.Data.SqlClient to 6.1.8 and SQL Server Management Objects (SMO) to 181.48.0. |
+| Object Explorer | Reorganized the database context-menu entries for data-tier application wizards, creating a project from a database, and Schema Compare. |
+| Query Editor | Extended Hot Exit (preview) to restore connection context for reopened query windows. Restored windows reconnect or prompt for a connection when first activated, according to authentication and reconnect settings. Passwords and access tokens aren't saved. |
+| Registered Servers | Added an **Open in Management Portal** command for eligible Azure SQL server registrations. |
+| Visual Studio | Updated to Visual Studio 18.13.0 [12501.278]. |
+
+#### Bug fixes in 22.13.0
+
+| Feature | Description |
+| --- | --- |
+| Activity Monitor | Fixed overly narrow initial column widths in the **Processes** pane. See [Activity Monitor column widths](https://developercommunity.visualstudio.com/t/Activity-Monitor-Processes-pane:-initia/10933710). |
+| Azure SQL Database | Fixed truncated and duplicate-looking maximum-size values when available database sizes are measured in terabytes. |
+| Azure Synapse Analytics | Fixed a syntax error when changing a dedicated SQL pool's maximum size or performance level in **Properties**. |
+| Connection dialog | Fixed Azure browsing showing an empty list without prompting for sign-in when no account is signed in. |
+| Data-tier application | Updated the help link in the Apply wizard. |
+| Data-tier application | Fixed **F1** not opening help in the new Create and Apply wizards for data-tier applications. |
+| Database Mail | Fixed an issue that prevented sending a test email when the Database Mail profile name contained special characters. |
+| Execution plans | Fixed an issue where execution plans didn't honor custom foreground and background colors configured in **Fonts and Colors**. |
+| Extended Events | Fixed an error when reopening an `.xel` file after restarting SSMS with Hot Exit enabled. |
+| Fabric Warehouse | Fixed slow table listing in Object Explorer when **Group by schema** is enabled. See [Fabric Warehouse table listing](https://developercommunity.visualstudio.com/t/SSMS-Object-Explorer-SMO-query-delays-Fa/11159445). |
+| GitHub Copilot in SSMS | Fixed an issue that hid user-configured MCP servers from the Agent mode tools picker. |
+| GitHub Copilot in SSMS | Corrected overstated AI-credit usage in the chat response footer. This affected the displayed usage, not actual billing. |
+| GitHub Copilot in SSMS | Fixed an issue where saved chats weren't listed after restarting while signed out of GitHub with a usable bring your own model (BYOM) provider. |
+| GitHub Copilot in SSMS | Fixed a missing authentication-broker dependency that could prevent chat initialization with Microsoft Entra MFA connections to Azure SQL Managed Instance. |
+| GitHub Copilot in SSMS | Improved initialization errors so component-loading failures no longer incorrectly report an unsupported connection context. |
+| Localization | Fixed bracket escaping in Japanese data-tier application wizard text. |
+| Migration Assistant | Corrected Azure SQL Database Hyperscale elastic-pool pricing estimates to include the applicable per-vCore hourly surcharge. |
+| Object Explorer | Reduced loading time when opening database and table context menus and when expanding database nodes. |
+| Query Editor | Removed unintended outer quotation marks from settings error messages. |
+| Query Editor | Corrected the description of the **Include the query in the result set** setting. |
+| Restore Database | Fixed an issue where point-in-time restore planning could select backups from the wrong recovery fork when backup history contained overlapping log sequence number ranges. |
+| Schema Compare | Fixed screen-reader access to group-header selection checkboxes. |
+| SQL Server Profiler | Fixed an error when launching SQL Server Profiler from the **Tools** menu while connected to Azure SQL Managed Instance. |
+| Table Designer | Fixed an issue that prevented opening tables on Azure SQL managed instances using the SQL Server 2022 update policy. See [Table Designer on SQL Managed Instance](https://developercommunity.visualstudio.com/t/SSMS-Table-Designer-fails-on-SQL-Managed/11184385). |
+
+<a id="22.12.1"></a>
+
+### 22.12.1
 
 - Release number: 22.12.1
 - Release date: November 17, 2026
