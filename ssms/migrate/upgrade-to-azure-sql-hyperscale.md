@@ -23,7 +23,8 @@ keywords:
 
 Use the **Upgrade to Hyperscale** experience in SQL Server Management Studio (SSMS) to assess databases on a SQL Server instance, review target recommendations, configure an Azure SQL Database Hyperscale pool, and migrate databases by using BACPAC files.
 
-This guide follows the workflow shown in the demo. The demo uses a SQL Server 2016 source and sample Azure resources. Your available targets, assessment results, prices, and wizard options can differ.
+> [!NOTE]
+> Before you start, in SSMS go to **Tools** > **Manage Preview Features**, select **Migration to Azure SQL Database Hyperscale**, and restart SSMS if prompted.
 
 For an overview of other SQL Server to Azure SQL migration paths, see [Migrate SQL Server to Azure SQL](migrate-sql-server-azure-sql.md).
 
@@ -46,7 +47,7 @@ The overview introduces Azure SQL Database Hyperscale and shows the readiness as
 
 ### 2. Run the assessment
 
-1. Under **View readiness to upgrade to Hyperscale**, select **Run assessment**.
+1. Under **View readiness to upgrade to Hyperscale**, select **Get Started**.
 1. Wait for the assessment to complete.
 1. Review the number of databases assessed, each database's migration readiness, and any findings.
 
@@ -54,9 +55,9 @@ The overview can also show a recommended target configuration and an estimated m
 
 ### 3. Review the detailed report
 
-Select **View detailed report** to open the assessment report. Review the target comparison, readiness, sizing, and estimated costs. The report can show options such as region, currency, compute commitment, and licensing assumptions. Use **View details** to inspect a target recommendation.
+Select **View detailed report** to open the assessment report. Review the target comparison, readiness, sizing, and estimated costs. The report can show options such as region, currency, compute commitment, and licensing assumptions. Use **Assessment details** to inspect a target recommendation.
 
-Confirm that the report's assumptions match your intended Azure region and purchasing options. The demo's prices and configurations are examples and aren't transferable to another workload or subscription.
+
 
 ### 4. Select databases
 
@@ -65,7 +66,6 @@ Confirm that the report's assumptions match your intended Azure region and purch
 1. Confirm the selected databases are ready and review any findings before you continue.
 1. Select **Start migration**.
 
-The demo selects two databases. Select only the databases that you intend to move in this migration.
 
 ### 5. Configure the target pool
 
@@ -85,7 +85,9 @@ Choose settings based on your workload, availability requirements, and budget. R
 
 In **Migrate Data**, confirm the target SQL server and destination pool. Choose a folder for the BACPAC files. SSMS saves a file for each selected database, using the database name in the `.bacpac` filename.
 
-The wizard warns that source database writes must be paused during BACPAC export. Plan and communicate this write pause before starting. This BACPAC workflow doesn't show continuous replication, so coordinate the write pause and application cutover to account for changes made after export.
+> [!IMPORTANT]
+> BACPAC files aren't encrypted, even when the source database uses transparent data encryption (TDE). Protect the folder and BACPAC files with appropriate access controls, and don't treat a BACPAC as a backup. TDE settings and keys aren't carried in the BACPAC: encryption of the imported database depends on the target database and logical server settings. If you use a customer-managed TDE key, configure and verify the target server's key access separately.
+
 
 When you're ready, start the migration. Keep SSMS open until it completes. The progress view tracks these operations:
 
@@ -99,8 +101,7 @@ The wizard notes that canceling keeps completed BACPAC files and created resourc
 
 When the wizard finishes, review the migration status in SSMS. The overview lists the target server for migrated databases and shows their status as **Migrated**.
 
-Before directing production traffic to the target, connect to the migrated databases and validate the data, application connectivity, and required access. Plan the production cutover separately; the demo ends after SSMS reports migration completion.
-
+Before directing production traffic to the target, connect to the migrated databases and validate the data, application connectivity, and required access.
 ## Related content
 
 - [Migrate SQL Server to Azure SQL](migrate-sql-server-azure-sql.md)
