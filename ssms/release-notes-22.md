@@ -4,7 +4,7 @@ description: Updates, improvements, and bug fixes for the current version of SQL
 author: mbarickman
 ms.author: mbarickman
 ms.reviewer: mahyon
-ms.date: 12/08/2026
+ms.date: 12/16/2026
 ms.service: sql-server-management-studio
 ms.topic: whats-new
 ms.collection:
@@ -29,11 +29,37 @@ For previous versions of SSMS, see:
 - [Release notes for SQL Server Management Studio (SSMS) 20](release-notes-20.md)
 - [Release notes for SQL Server Management Studio (SSMS) 19 and earlier versions](release-notes-19.md)
 
+<a id="22.13.2"></a>
+
+### 22.13.2
+
+**[Download SQL Server Management Studio (SSMS) 22](https://aka.ms/ssms/22/release/vs_SSMS.exe)**
+
+- Release number: 22.13.2
+- Release date: December 16, 2026
+
+#### What's new in 22.13.2
+
+| Feature | Details |
+| --- | --- |
+| Migration Assistant | Added a BACPAC migration wizard to export and import up to 25 databases into a new or existing Azure SQL Database Hyperscale elastic pool, with row-count verification. |
+| Migration Assistant | Added an experience to register SQL Server instances that aren't enabled by Azure Arc with Azure from Migration Assistant. |
+| Migration Assistant | Added database sizes and guidance when selecting databases for Hyperscale migration. For databases larger than 200 GB, Azure Database Migration Service (DMS) is recommended. |
+| Visual Studio | Updated to Visual Studio 18.13.2 [12514.329]. |
+
+#### Bug fixes in 22.13.2
+
+| Feature | Description |
+| --- | --- |
+| Data-tier application | Fixed an issue where the database import command opened the database creation experience without an option to select a `.bacpac` file. See [BACPAC import in SSMS](https://developercommunity.visualstudio.com/t/SQL-Management-Studio-opens-New-Database/11183988). |
+| Migration Assistant | Fixed an issue where the **Upgrade to Hyperscale** wizard displayed unnecessary database columns and sorted database sizes incorrectly. |
+| Migration Assistant | Fixed an issue where running Migration Assistant on native ARM64 installations could crash SSMS. The **Migrate SQL Server** command is now unavailable on ARM64, with guidance to use x64 SSMS. |
+| Migration Assistant | Fixed an issue where Hyperscale readiness, database-selection guidance and zone-redundancy descriptions were unclear. |
+| Migration Assistant | Fixed an issue where the **Register SQL Server with Azure** dialog was oversized and didn't fit correctly on small displays or at high display scaling. |
+
 <a id="22.13.0"></a>
 
 ### 22.13.0
-
-**[Download SQL Server Management Studio (SSMS) 22](https://aka.ms/ssms/22/release/vs_SSMS.exe)**
 
 - Release number: 22.13.0
 - Release date: December 8, 2026
