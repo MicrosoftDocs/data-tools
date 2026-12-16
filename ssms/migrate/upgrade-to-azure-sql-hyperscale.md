@@ -30,7 +30,7 @@ For an overview of other SQL Server to Azure SQL migration paths, see [Migrate S
 ## Prerequisites
 
 - SSMS 22 or later, with the **Hybrid and Migration** workload installed. For installation steps, see [Modify SSMS and language packs](../install/modify.md).
-- A connection to the source SQL Server instance. The migration workflow requires a source instance login with **sysadmin** permissions.
+- A connection to the source SQL Server instance. The migration workflow requires a source instance authentication with **sysadmin** permissions.
 - An Azure account and access to the subscription, target SQL server, and resources that you use to create or select the Hyperscale pool.
 - A writable local folder with enough space for the BACPAC files. The wizard replaces existing BACPAC files with the same names in the selected folder.
 - A planned source write pause during BACPAC export. Coordinate the pause with application owners and plan when to direct application traffic to the target.
