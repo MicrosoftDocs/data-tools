@@ -141,6 +141,8 @@ items:
         items:
           - name: Migrate SQL Server to Azure SQL
             href: migrate/migrate-sql-server-azure-sql.md
+          - name: Upgrade SQL Server databases to Azure SQL Database Hyperscale
+            href: migrate/upgrade-to-azure-sql-hyperscale.md
           - name: Upgrade SQL Server
             href: migrate/upgrade-sql-server.md
 
