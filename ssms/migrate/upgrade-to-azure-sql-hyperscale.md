@@ -1,5 +1,5 @@
 ---
-title: Upgrade SQL Server databases to Azure SQL Database Hyperscale by using SSMS
+title: Upgrade SQL Server databases to Azure SQL Database Hyperscale
 description: Learn how to assess SQL Server databases, configure an Azure SQL Database Hyperscale pool, migrate databases with BACPAC, and validate the result in SSMS.
 author: nilabjaball
 ms.author: niball
@@ -19,7 +19,7 @@ keywords:
   - Hyperscale pool
 ---
 
-# Upgrade SQL Server databases to Azure SQL Database Hyperscale by using SSMS
+# Upgrade SQL Server databases to Azure SQL Database Hyperscale
 
 Use the **Upgrade to Hyperscale** experience in SQL Server Management Studio (SSMS) to assess databases on a SQL Server instance, review target recommendations, configure an Azure SQL Database Hyperscale pool, and migrate databases by using BACPAC files.
 
