@@ -79,8 +79,7 @@ Choose an existing Hyperscale pool, or create a pool. When creating a pool, prov
 - Backup storage redundancy
 - Azure resource group
 
-Choose settings based on your workload, availability requirements, and budget. Review the target configuration before continuing; the values shown in the recording are demo settings, not recommended production settings.
-
+Choose settings based on your workload, availability requirements, and budget. Review the target configuration before continuing.
 ### 6. Choose the BACPAC folder and start migration
 
 In **Migrate Data**, confirm the target SQL server and destination pool. Choose a folder for the BACPAC files. SSMS saves a file for each selected database, using the database name in the `.bacpac` filename.
